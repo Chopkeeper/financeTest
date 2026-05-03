@@ -1,0 +1,6 @@
+{
+  "name": "Employee Payroll Portal",
+  "description": "A professional-grade payroll system with role-based access, Excel data processing, and PDF payslip generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["Full-Stack", "File Processing", "Data Visualization"]
+}
